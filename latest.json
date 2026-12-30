@@ -1,7 +1,7 @@
 {
- "build": 4,
- "size": 3497088,
- "sha256": "313060b70d2908a64fc0ef748efbf16ac3666f2d31500403e13e6c91d20458d5",
- "notes": "Replaces the test version. Nothing else has changed.",
- "signature": "MEUCIQCTTR5uDJ5WpIiXYg136vcSbQkEr75jZLHdldDl1E1QOgIgChkyFHSxAZY/IREDIJ4pbS90ka+rxKVDdNGlujLWcJw="
+ "build": 5,
+ "size": 3497360,
+ "sha256": "f31f531e9a36b1b354d08116133bffc220c979f545a1e085e8b04dcaf42b64bd",
+ "notes": "Settings now show the version number.",
+ "signature": "MEQCIAjLK297z+w3/GEMC3CEDDcl1uEhABnPcEYGZG9pB8lDAiAKkZr2vPT+4vMVd1bhZnES0rwg0FFnE0+0U/EURY4N/A=="
 }
