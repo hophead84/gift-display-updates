@@ -1,7 +1,7 @@
 {
- "build": 2,
- "size": 3497088,
- "sha256": "708366cbb9a1b352349e3a25365ef6da90f687b1823c9b27ab642cd4bfea05ae",
- "notes": "A test of updating over the internet. Nothing else has changed.",
- "signature": "MEYCIQCqmdtLS9vb7dCbF4Q33RiVSf7dpMv0XZKUrgYAzan+6wIhAMJYh6AtYvKesYqyu9ycQwSPtp6YZtIixns8LH7c09oJ"
+ "build": 3,
+ "size": 3497104,
+ "sha256": "f4e5cbf5b2a35369c5ff26853b7b167191e14354bde8129cd161fb97e0edf003",
+ "notes": "TEST: broken on purpose. The display should go back by itself after 15 minutes.",
+ "signature": "MEQCIDzR+SqnZPCKTo3coDAocNF9z/Q4BSiw814ljF8fiiCrAiBFFaSN/yGtXMM6OTGb8igHzw7M7yAFjMoTG3dhjdCm7A=="
 }
