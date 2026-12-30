@@ -1,7 +1,7 @@
 {
- "build": 5,
- "size": 3497360,
- "sha256": "f31f531e9a36b1b354d08116133bffc220c979f545a1e085e8b04dcaf42b64bd",
- "notes": "Settings now show the version number.",
- "signature": "MEQCIAjLK297z+w3/GEMC3CEDDcl1uEhABnPcEYGZG9pB8lDAiAKkZr2vPT+4vMVd1bhZnES0rwg0FFnE0+0U/EURY4N/A=="
+ "build": 6,
+ "size": 3508672,
+ "sha256": "84681b58ced4e8f851a9f91a30487d361fd694d8870f988348da4f195b9777e0",
+ "notes": "Adds the plane of the day, and a button in Settings to turn the screen.",
+ "signature": "MEUCIDDnqM+qGosQE2yd39mhsI4NG/v6HvuSjF2claHgEJt2AiEAzqQjVAgUUF383qbpDodKx3B3tNlZzeKsiG6LRxM3HuA="
 }
