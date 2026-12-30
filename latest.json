@@ -1,7 +1,7 @@
 {
- "build": 3,
- "size": 3497104,
- "sha256": "f4e5cbf5b2a35369c5ff26853b7b167191e14354bde8129cd161fb97e0edf003",
- "notes": "TEST: broken on purpose. The display should go back by itself after 15 minutes.",
- "signature": "MEQCIDzR+SqnZPCKTo3coDAocNF9z/Q4BSiw814ljF8fiiCrAiBFFaSN/yGtXMM6OTGb8igHzw7M7yAFjMoTG3dhjdCm7A=="
+ "build": 4,
+ "size": 3497088,
+ "sha256": "313060b70d2908a64fc0ef748efbf16ac3666f2d31500403e13e6c91d20458d5",
+ "notes": "Replaces the test version. Nothing else has changed.",
+ "signature": "MEUCIQCTTR5uDJ5WpIiXYg136vcSbQkEr75jZLHdldDl1E1QOgIgChkyFHSxAZY/IREDIJ4pbS90ka+rxKVDdNGlujLWcJw="
 }
