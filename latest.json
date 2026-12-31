@@ -1,7 +1,7 @@
 {
- "build": 6,
- "size": 3508672,
- "sha256": "84681b58ced4e8f851a9f91a30487d361fd694d8870f988348da4f195b9777e0",
- "notes": "Adds the plane of the day, and a button in Settings to turn the screen.",
- "signature": "MEUCIDDnqM+qGosQE2yd39mhsI4NG/v6HvuSjF2claHgEJt2AiEAzqQjVAgUUF383qbpDodKx3B3tNlZzeKsiG6LRxM3HuA="
+ "build": 7,
+ "size": 3865456,
+ "sha256": "7fecad6d49c5a713582503eed16c8f2eb136aa9aefeec64b0d8f7fca311dda14",
+ "notes": "Adds five alarm sounds for the timer, and a louder medium volume.",
+ "signature": "MEUCIQDWoZyQAvePdjBcdnJCbzwtMijtGhChn5IguXkxV+SHjwIgT9jSD53CLAt297NBYIO2fuNv9FgVX5eFA8Z4ivRqzEU="
 }
