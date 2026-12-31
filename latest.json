@@ -1,7 +1,7 @@
 {
- "build": 7,
- "size": 3865456,
- "sha256": "7fecad6d49c5a713582503eed16c8f2eb136aa9aefeec64b0d8f7fca311dda14",
- "notes": "Adds five alarm sounds for the timer, and a louder medium volume.",
- "signature": "MEUCIQDWoZyQAvePdjBcdnJCbzwtMijtGhChn5IguXkxV+SHjwIgT9jSD53CLAt297NBYIO2fuNv9FgVX5eFA8Z4ivRqzEU="
+ "build": 8,
+ "size": 3866800,
+ "sha256": "75fa2bc16deca8490fd214549cd411f743235ca8f7995e5aa903823496b79ae4",
+ "notes": "Keeps touch working more reliably, and shows your saved alarm sound.",
+ "signature": "MEUCIB7aST7gHZKqYSgCdNbIhFK4ouptX0wLUCOE0lEM9FI7AiEAq6fpNP5hjeHitBKNwd7FeL23H5AXn0J5UNhVlqcgDyg="
 }
