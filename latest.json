@@ -1,7 +1,7 @@
 {
- "build": 9,
- "size": 3868992,
- "sha256": "04f9bcaa7e51158493e8a7c2dffcc650d782b9bce4d074cedfaf8cbee16e0b1e",
- "notes": "The screen can now switch off by itself, between set hours or from a set time until it is touched.",
- "signature": "MEQCICKa6x4+iF4kkmqlbhap3SJY3DksF6FcMeLSoVy6JvMBAiBE9ZZhsAlEZG/hNvGUxqg2I3jKZvelKr+uAqHbYByAQQ=="
+ "build": 10,
+ "size": 3877232,
+ "sha256": "280dd89073978720bf2b8fd922a67c2335e61071ead3d83f1e0446b511d17b87",
+ "notes": "New photos arrive faster and show up by themselves. Photos can be seen and deleted on the web page.",
+ "signature": "MEYCIQC8wBcWev5N0S8+2iIhsGGPdpYxjD29uVrlFe5sXiEnQgIhAKxURQrCkIJKtqjdyBDc1ERAAi3FZyMkF7FvHawj56g1"
 }
